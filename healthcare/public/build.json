@@ -1,0 +1,4 @@
+{
+  "css": ["public/scss/my_theme.scss"],
+  "js": ["public/js/force_build.js"]
+}

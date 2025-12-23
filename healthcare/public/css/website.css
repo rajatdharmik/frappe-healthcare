@@ -1,0 +1,499 @@
+/* ============================================
+   WEBSITE STYLES - ORANGE THEME WITH ANIMATIONS
+   ============================================ */
+
+/* Animated Body */
+.website-body {
+	background: linear-gradient(135deg, var(--primary-50) 0%, #ffffff 100%) !important;
+	animation: gradientShift 15s ease infinite;
+	background-size: 400% 400%;
+}
+
+/* Animated Hero Section */
+.hero-section {
+	background: linear-gradient(
+		135deg,
+		var(--primary-color) 0%,
+		var(--primary-dark) 100%
+	) !important;
+	color: white !important;
+	padding: 100px 0 !important;
+	border-radius: 0 0 60px 60px !important;
+	margin-bottom: 80px !important;
+	position: relative;
+	overflow: hidden;
+	animation: gradientShift 8s ease infinite;
+}
+
+.hero-section:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+		radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+	animation: float 6s ease-in-out infinite;
+}
+
+.hero-title {
+	font-size: 3.5rem !important;
+	font-weight: 800 !important;
+	line-height: 1.2 !important;
+	margin-bottom: 1.5rem !important;
+	animation: slideInDown 1s ease, typing 2s steps(30) 1s forwards;
+	white-space: nowrap;
+	overflow: hidden;
+	position: relative;
+}
+
+.hero-title:after {
+	content: "|";
+	position: absolute;
+	right: 0;
+	animation: blink 1s infinite;
+}
+
+.hero-subtitle {
+	font-size: 1.5rem !important;
+	opacity: 0.9 !important;
+	margin-bottom: 2.5rem !important;
+	animation: fadeInUp 1s ease 0.5s both;
+}
+
+/* Animated CTA Buttons */
+.btn-cta {
+	background: linear-gradient(135deg, white, var(--primary-100)) !important;
+	color: var(--primary-color) !important;
+	padding: 16px 40px !important;
+	font-weight: 700 !important;
+	border-radius: 50px !important;
+	border: 3px solid rgba(255, 255, 255, 0.3) !important;
+	font-size: 1.2rem !important;
+	transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+	animation: float 3s ease-in-out infinite 1s, fadeInUp 1s ease 1s both;
+	position: relative;
+	overflow: hidden;
+	z-index: 1;
+}
+
+.btn-cta:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+	transition: left 0.7s;
+	z-index: -1;
+}
+
+.btn-cta:hover {
+	transform: translateY(-5px) scale(1.05) !important;
+	box-shadow: 0 20px 40px rgba(249, 115, 22, 0.3), 0 0 0 10px rgba(255, 255, 255, 0.1) !important;
+	animation: pulse-orange 1s infinite;
+}
+
+.btn-cta:hover:before {
+	left: 100%;
+}
+
+/* Animated Feature Cards */
+.feature-card {
+	background: white !important;
+	border-radius: 20px !important;
+	padding: 50px 30px !important;
+	text-align: center !important;
+	box-shadow: 0 15px 35px rgba(249, 115, 22, 0.08) !important;
+	transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+	border: 2px solid transparent !important;
+	height: 100% !important;
+	animation: fadeInUp 0.8s ease;
+	position: relative;
+	overflow: hidden;
+}
+
+.feature-card:nth-child(1) {
+	animation-delay: 0.2s;
+}
+.feature-card:nth-child(2) {
+	animation-delay: 0.4s;
+}
+.feature-card:nth-child(3) {
+	animation-delay: 0.6s;
+}
+
+.feature-card:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 5px;
+	background: linear-gradient(
+		90deg,
+		var(--primary-color),
+		var(--secondary-color),
+		var(--primary-color)
+	);
+	background-size: 200% 100%;
+	animation: gradientShift 3s ease infinite;
+}
+
+.feature-card:hover {
+	transform: translateY(-15px) scale(1.02) !important;
+	box-shadow: 0 30px 60px rgba(249, 115, 22, 0.15), inset 0 0 0 2px rgba(249, 115, 22, 0.1) !important;
+	border-color: var(--primary-color) !important;
+	animation: float 2s ease-in-out infinite;
+}
+
+.feature-icon {
+	background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)) !important;
+	width: 100px !important;
+	height: 100px !important;
+	border-radius: 50% !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	margin: 0 auto 30px auto !important;
+	color: white !important;
+	font-size: 2.5rem !important;
+	animation: float 3s ease-in-out infinite;
+	transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+	transform: scale(1.1) rotate(15deg);
+	animation: bounce 0.8s;
+}
+
+/* Animated Testimonials */
+.testimonial-card {
+	background: white !important;
+	border-radius: 20px !important;
+	padding: 40px !important;
+	box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05) !important;
+	border-left: 5px solid var(--primary-color) !important;
+	position: relative !important;
+	animation: fadeInUp 0.8s ease;
+	transition: all 0.4s ease;
+}
+
+.testimonial-card:nth-child(odd) {
+	animation-delay: 0.2s;
+}
+
+.testimonial-card:before {
+	content: '"' !important;
+	font-size: 100px !important;
+	color: var(--primary-color) !important;
+	opacity: 0.1 !important;
+	position: absolute !important;
+	top: -30px !important;
+	left: 20px !important;
+	animation: float 4s ease-in-out infinite;
+}
+
+.testimonial-card:hover {
+	transform: translateY(-10px) rotate(1deg);
+	box-shadow: 0 25px 50px rgba(249, 115, 22, 0.1) !important;
+	border-left-width: 8px;
+}
+
+/* Animated Pricing Cards */
+.pricing-card {
+	background: white !important;
+	border-radius: 25px !important;
+	padding: 50px 40px !important;
+	text-align: center !important;
+	box-shadow: 0 20px 40px rgba(249, 115, 22, 0.08) !important;
+	border: 3px solid var(--gray-200) !important;
+	transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+	position: relative !important;
+	overflow: hidden !important;
+	animation: fadeInUp 0.8s ease;
+}
+
+.pricing-card:nth-child(2) {
+	animation-delay: 0.3s;
+}
+
+.pricing-card.popular {
+	border-color: var(--primary-color) !important;
+	transform: scale(1.05) !important;
+	animation: pulse-orange 2s infinite, float 3s ease-in-out infinite;
+}
+
+.pricing-card.popular:before {
+	content: "MOST POPULAR" !important;
+	position: absolute !important;
+	top: 0 !important;
+	right: 0 !important;
+	background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)) !important;
+	color: white !important;
+	padding: 12px 30px !important;
+	font-size: 14px !important;
+	font-weight: 700 !important;
+	border-radius: 0 0 0 30px !important;
+	animation: bounce 1s infinite;
+}
+
+.pricing-card:hover {
+	transform: translateY(-15px) scale(1.02) !important;
+	box-shadow: 0 30px 60px rgba(249, 115, 22, 0.15) !important;
+	border-color: var(--primary-color) !important;
+}
+
+.pricing-card.popular:hover {
+	transform: translateY(-15px) scale(1.07) !important;
+}
+
+.price-amount {
+	font-size: 4rem !important;
+	font-weight: 800 !important;
+	color: var(--primary-color) !important;
+	margin: 30px 0 !important;
+	position: relative;
+	display: inline-block;
+	animation: float 3s ease-in-out infinite;
+}
+
+.price-amount:before {
+	content: "$";
+	font-size: 2rem;
+	position: absolute;
+	top: 10px;
+	left: -25px;
+	opacity: 0.7;
+}
+
+/* Animated Footer */
+.website-footer {
+	background: linear-gradient(135deg, #1f2937, #374151) !important;
+	color: white !important;
+	padding: 80px 0 40px 0 !important;
+	margin-top: 100px !important;
+	position: relative;
+	overflow: hidden;
+}
+
+.website-footer:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 5px;
+	background: linear-gradient(
+		90deg,
+		var(--primary-color),
+		var(--secondary-color),
+		var(--primary-color)
+	);
+	background-size: 200% 100%;
+	animation: gradientShift 3s ease infinite;
+}
+
+.footer-links a {
+	color: #d1d5db !important;
+	text-decoration: none !important;
+	transition: all 0.3s ease !important;
+	display: block !important;
+	margin-bottom: 12px !important;
+	padding-left: 0;
+	animation: fadeInUp 0.6s ease;
+}
+
+.footer-links a:hover {
+	color: var(--primary-color) !important;
+	padding-left: 10px;
+	transform: translateX(5px);
+}
+
+.social-icons a {
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	width: 50px !important;
+	height: 50px !important;
+	background: rgba(255, 255, 255, 0.1) !important;
+	border-radius: 50% !important;
+	margin-right: 15px !important;
+	transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+	animation: float 3s ease-in-out infinite;
+	animation-delay: calc(var(--icon-index, 0) * 0.2s);
+}
+
+.social-icons a:hover {
+	background: var(--primary-color) !important;
+	transform: translateY(-5px) rotate(15deg) scale(1.1);
+	animation: bounce 0.6s;
+	box-shadow: 0 10px 20px rgba(249, 115, 22, 0.3);
+}
+
+/* Animated Blog Cards */
+.blog-card {
+	background: white !important;
+	border-radius: 20px !important;
+	overflow: hidden !important;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+	transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+	height: 100% !important;
+	animation: fadeInUp 0.8s ease;
+}
+
+.blog-card:hover {
+	transform: translateY(-15px) rotate(1deg) !important;
+	box-shadow: 0 30px 60px rgba(249, 115, 22, 0.15) !important;
+}
+
+.blog-image {
+	height: 220px !important;
+	width: 100% !important;
+	object-fit: cover !important;
+	transition: transform 0.6s ease !important;
+}
+
+.blog-card:hover .blog-image {
+	transform: scale(1.1) rotate(2deg);
+}
+
+/* Animated Contact Form */
+.website-form {
+	background: white !important;
+	border-radius: 25px !important;
+	padding: 50px !important;
+	box-shadow: 0 20px 40px rgba(249, 115, 22, 0.08) !important;
+	animation: slideInDown 0.8s ease;
+	position: relative;
+	overflow: hidden;
+}
+
+.website-form:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 5px;
+	background: linear-gradient(
+		90deg,
+		var(--primary-color),
+		var(--secondary-color),
+		var(--primary-color)
+	);
+	background-size: 200% 100%;
+	animation: gradientShift 3s ease infinite;
+}
+
+.form-group {
+	margin-bottom: 30px !important;
+	animation: fadeInUp 0.6s ease;
+	animation-fill-mode: both;
+}
+
+.form-group:nth-child(1) {
+	animation-delay: 0.1s;
+}
+.form-group:nth-child(2) {
+	animation-delay: 0.2s;
+}
+.form-group:nth-child(3) {
+	animation-delay: 0.3s;
+}
+
+.form-label {
+	display: block !important;
+	margin-bottom: 10px !important;
+	font-weight: 600 !important;
+	color: var(--gray-700) !important;
+	font-size: 1.1rem;
+	position: relative;
+	padding-left: 25px;
+}
+
+.form-label:before {
+	content: "▶";
+	position: absolute;
+	left: 0;
+	color: var(--primary-color);
+	animation: bounce 1s infinite;
+}
+
+/* Animated Contact Info */
+.contact-info-box {
+	background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)) !important;
+	color: white !important;
+	border-radius: 25px !important;
+	padding: 50px 40px !important;
+	height: 100% !important;
+	animation: float 4s ease-in-out infinite, fadeInUp 0.8s ease;
+	position: relative;
+	overflow: hidden;
+}
+
+.contact-info-box:before {
+	content: "";
+	position: absolute;
+	top: -50%;
+	left: -50%;
+	width: 200%;
+	height: 200%;
+	background: linear-gradient(
+		45deg,
+		transparent 30%,
+		rgba(255, 255, 255, 0.1) 50%,
+		transparent 70%
+	);
+	animation: shine 4s infinite;
+}
+
+.contact-icon {
+	font-size: 3rem !important;
+	margin-bottom: 25px !important;
+	opacity: 0.9 !important;
+	display: inline-block;
+	animation: float 3s ease-in-out infinite;
+}
+
+/* Scroll Animations */
+.scroll-animate {
+	opacity: 0;
+	transform: translateY(30px);
+	transition: all 0.8s ease;
+}
+
+.scroll-animate.visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+/* Parallax Sections */
+.parallax-section {
+	background-attachment: fixed !important;
+	background-position: center !important;
+	background-repeat: no-repeat !important;
+	background-size: cover !important;
+	animation: gradientShift 20s ease infinite;
+}
+
+/* Responsive Animations */
+@media (max-width: 768px) {
+	.hero-title {
+		font-size: 2.5rem !important;
+		animation: slideInDown 0.8s ease;
+	}
+
+	.feature-card,
+	.pricing-card,
+	.testimonial-card {
+		animation: fadeInUp 0.6s ease;
+	}
+
+	.btn-cta:hover {
+		transform: translateY(-3px) scale(1.02) !important;
+		animation: pulse-orange 1s infinite;
+	}
+}

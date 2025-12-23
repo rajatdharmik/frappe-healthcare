@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-12-18 21:14:29.708429",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "name1",
+  "registration_date",
+  "registration_no",
+  "gender",
+  "above_information_is_true",
+  "savebtn",
+  "column_break_zkcp",
+  "profile_picture",
+  "text_editor_asut",
+  "contact_details_section",
+  "address",
+  "district",
+  "pin_no",
+  "mobile_no",
+  "column_break_lyeu",
+  "email",
+  "taluka"
+ ],
+ "fields": [
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Name"
+  },
+  {
+   "fieldname": "registration_date",
+   "fieldtype": "Datetime",
+   "in_filter": 1,
+   "label": "Registration Date"
+  },
+  {
+   "fieldname": "registration_no",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Registration No "
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Gender",
+   "options": "Male\nFemale"
+  },
+  {
+   "fieldname": "profile_picture",
+   "fieldtype": "Attach Image",
+   "label": "Profile Picture"
+  },
+  {
+   "default": "0",
+   "fieldname": "above_information_is_true",
+   "fieldtype": "Check",
+   "label": "above information is true."
+  },
+  {
+   "bold": 1,
+   "fieldname": "savebtn",
+   "fieldtype": "Button",
+   "label": "Save"
+  },
+  {
+   "fieldname": "column_break_zkcp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "text_editor_asut",
+   "fieldtype": "Text Editor"
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Select",
+   "label": "District",
+   "options": "Nagpur\nPune\nMumbai\nDelhi"
+  },
+  {
+   "fieldname": "pin_no",
+   "fieldtype": "Data",
+   "label": "Pin No"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Phone",
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "column_break_lyeu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "taluka",
+   "fieldtype": "Data",
+   "label": "Taluka"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-18 22:39:45.904636",
+ "modified_by": "Administrator",
+ "module": "Orange City Health Care",
+ "name": "Docter",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

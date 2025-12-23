@@ -1,0 +1,295 @@
+/* ============================================
+   ORANGE THEME – FRAPPE v15 (PROFESSIONAL FIXED)
+   ============================================ */
+
+/* =====================
+   ROOT VARIABLES
+   ===================== */
+:root {
+	--primary-color: #f97316;
+	--primary-dark: #ea580c;
+	--primary-light: #fb923c;
+	--primary-50: #fff7ed;
+	--primary-100: #ffedd5;
+
+	--secondary-color: #0ea5e9;
+
+	--gray-50: #f9fafb;
+	--gray-100: #f3f4f6;
+	--gray-200: #e5e7eb;
+	--gray-300: #d1d5db;
+	--gray-400: #9ca3af;
+	--gray-500: #6b7280;
+	--gray-700: #374151;
+	--gray-900: #111827;
+
+	--border-radius: 10px;
+	--border-radius-sm: 6px;
+
+	--shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+	--shadow-md: 0 4px 10px rgba(0, 0, 0, 0.12);
+	--shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.18);
+
+	--transition-fast: 0.2s ease;
+	--transition-medium: 0.3s ease;
+}
+
+/* =====================
+   GLOBAL
+   ===================== */
+body {
+	font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	background: linear-gradient(135deg, var(--primary-50), #ffffff);
+	color: var(--gray-900);
+}
+
+/* =====================
+   HEADINGS (ONLY)
+   ===================== */
+.page-title,
+.layout-main-section h1 {
+	background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-weight: 700;
+}
+
+/* =====================
+   🔴 CRITICAL FIX: LABELS & TEXT
+   ===================== */
+label,
+.control-label,
+.form-section .section-head,
+.form-section h4,
+.form-section h5,
+.widget-head,
+.dashboard-section h4,
+.dashboard-section h5,
+.shortcut-label,
+.shortcut-title {
+	background: none !important;
+	-webkit-background-clip: initial !important;
+	-webkit-text-fill-color: var(--gray-700) !important;
+	color: var(--gray-700) !important;
+	font-weight: 600;
+}
+
+/* Remove arrow animation from labels (unprofessional for ERP) */
+.control-label::before {
+	content: none !important;
+}
+
+/* =====================
+   NAVBAR
+   ===================== */
+.navbar {
+	background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)) !important;
+	box-shadow: var(--shadow-md);
+	position: relative;
+	overflow: visible !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+	color: #ffffff !important;
+	font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+	transform: translateY(-1px);
+}
+
+/* =====================
+   SEARCH (AWESOMPLETE FIX)
+   ===================== */
+.input-group.search-bar {
+	position: relative;
+}
+
+.awesomplete ul {
+	position: absolute !important;
+	top: 100%;
+	left: 0;
+	z-index: 9999 !important;
+	background: #ffffff;
+	border: 1px solid var(--gray-200);
+	border-radius: 8px;
+	box-shadow: var(--shadow-lg);
+	max-height: 300px;
+	overflow-y: auto;
+}
+
+.awesomplete li {
+	padding: 8px 12px;
+	cursor: pointer;
+	color: var(--gray-900);
+}
+
+.awesomplete li:hover,
+.awesomplete li[aria-selected="true"] {
+	background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+	color: #ffffff;
+}
+
+/* =====================
+   BUTTONS (CONTROLLED ANIMATION)
+   ===================== */
+.btn {
+	border-radius: var(--border-radius);
+	font-weight: 600;
+	transition: var(--transition-medium);
+}
+
+.btn-primary {
+	background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)) !important;
+	border: none;
+	color: #ffffff;
+	box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
+}
+
+.btn-primary:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(249, 115, 22, 0.45);
+}
+
+/* ====================================
+   CARDS & WIDGETS – ORIGINAL STYLE FIX
+   ==================================== */
+
+.card,
+.widget,
+.dashboard-widget-box {
+	position: relative;
+	border-radius: var(--border-radius) !important;
+	border: 1px solid var(--gray-200) !important;
+	background: #ffffff;
+	box-shadow: var(--shadow-sm) !important;
+	transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+	overflow: hidden;
+}
+
+/* 🔶 TOP SHINE STRIP (same as your old CSS) */
+.card::before,
+.widget::before,
+.dashboard-widget-box::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 3px;
+	background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+	transition: left 0.6s ease;
+}
+
+/* 🔥 HOVER EFFECT */
+.card:hover::before,
+.widget:hover::before,
+.dashboard-widget-box:hover::before {
+	left: 100%;
+}
+
+/* 🧲 LIFT + SHADOW */
+.card:hover,
+.widget:hover,
+.dashboard-widget-box:hover {
+	transform: translateY(-6px);
+	box-shadow: var(--shadow-lg) !important;
+	border-color: var(--primary-light) !important;
+}
+
+/* 🧘 Prevent text glitches */
+.card *,
+.widget *,
+.dashboard-widget-box * {
+	transform: none !important;
+	animation: none !important;
+}
+
+/* =====================
+   FORM CONTROLS (NO ANIMATION BUGS)
+   ===================== */
+.form-control,
+.input-with-feedback {
+	border-radius: var(--border-radius-sm);
+	border: 2px solid var(--gray-300);
+	padding: 10px 14px;
+	color: var(--gray-900);
+	background: #ffffff;
+	transition: var(--transition-fast);
+}
+
+.form-control:focus,
+.input-with-feedback:focus {
+	border-color: var(--primary-color);
+	box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+	transform: none;
+	animation: none;
+}
+
+/* =====================
+   SELECT – CHROME / EDGE FIX
+   ===================== */
+select,
+select.form-control {
+	appearance: auto !important;
+	-webkit-appearance: menulist !important;
+	background-color: #ffffff !important;
+	color: var(--gray-900) !important;
+	-webkit-text-fill-color: var(--gray-900) !important;
+	opacity: 1 !important;
+}
+
+select option {
+	color: var(--gray-900);
+	background-color: #ffffff;
+}
+
+/* =====================
+   SHORTCUTS (TEXT FIXED)
+   ===================== */
+.dashboard-section .shortcut {
+	border-radius: 12px;
+	border: 1px solid var(--gray-200);
+	background: #ffffff;
+	box-shadow: var(--shadow-sm);
+	transition: var(--transition-medium);
+}
+
+.dashboard-section .shortcut:hover {
+	border-color: var(--primary-color);
+	box-shadow: var(--shadow-md);
+}
+
+/* =====================
+   DATATABLE
+   ===================== */
+.datatable .dt-row:hover {
+	background: var(--primary-50);
+}
+
+/* =====================
+   MODAL
+   ===================== */
+.modal-content {
+	border-radius: 16px;
+	box-shadow: var(--shadow-lg);
+}
+
+/* =====================
+   ALERTS
+   ===================== */
+.alert-success {
+	background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+	color: #065f46;
+	border-left: 4px solid #10b981;
+}
+
+/* =====================
+   RESPONSIVE
+   ===================== */
+@media (max-width: 768px) {
+	.btn:hover {
+		transform: none;
+	}
+}

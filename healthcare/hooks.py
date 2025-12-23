@@ -247,3 +247,37 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+# app_include_css = [
+#     "/assets/healthcare/css/healthcare.bundle.css"
+# ]
+
+# app_include_css = [
+#     "/assets/css/my_theme.css"
+# ]
+
+
+# 🔴 ADD THESE 3 LINES - This injects CSS into Desk/Backend
+app_include_css = [
+    "/assets/healthcare/css/custom.css",
+     "/assets/healthcare/css/desk.css"
+    #  "/assets/your_custom_app/css/form-elements.css"
+]
+
+# 🔴 ADD THESE LINES for website/portal styling
+web_include_css = [
+    "/assets/healthcare/css/website.css"
+]
+
+# Optional: Add JavaScript
+app_include_js = ["/assets/healthcare/js/custom.js","/assets/healthcare/js/awesomplete_fix.js"]
+
+# Required for Frappe 15
+scheduler_events = {}
+fixtures = []
+
+# Optional: Setup after install
+after_install = "custom_app.setup.after_install"
+
+
+
+

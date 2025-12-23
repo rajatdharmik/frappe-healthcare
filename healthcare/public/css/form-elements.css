@@ -1,0 +1,78 @@
+/* ============================================
+   FORM ELEMENTS – SAFE OVERRIDES (FRAPPE 15)
+   ============================================ */
+
+/* Base form control */
+.form-control,
+.input-with-feedback,
+.control-input input,
+.control-input textarea {
+	background-color: #ffffff;
+	color: #1f2937; /* rgb(31,41,55) */
+	border: 1px solid var(--gray-300);
+	border-radius: 8px;
+	padding: 10px 14px;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus state */
+.form-control:focus,
+.input-with-feedback:focus,
+.control-input input:focus,
+.control-input textarea:focus {
+	border-color: var(--primary-color);
+	box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+	outline: none;
+}
+
+/* LABELS (your issue fix) */
+.control-label,
+.form-label,
+label {
+	color: #1f2937 !important;
+	font-weight: 600;
+	opacity: 1 !important;
+}
+
+/* Placeholders */
+.form-control::placeholder,
+input::placeholder,
+textarea::placeholder {
+	color: #9ca3af;
+	opacity: 1;
+}
+
+/* SELECT – CRITICAL SAFE FIX */
+select.form-control {
+	background-color: #ffffff;
+	color: #1f2937 !important;
+	border: 1px solid var(--gray-300);
+	appearance: menulist;
+	-webkit-appearance: menulist;
+	opacity: 1;
+	transform: none !important;
+	animation: none !important;
+}
+
+/* Options */
+select option {
+	color: #1f2937;
+	background: #ffffff;
+}
+
+/* Disabled */
+.form-control:disabled,
+select:disabled {
+	background-color: #f3f4f6;
+	color: #9ca3af;
+	cursor: not-allowed;
+}
+
+/* Validation */
+.has-error .form-control {
+	border-color: #ef4444;
+}
+
+.has-success .form-control {
+	border-color: #10b981;
+}
